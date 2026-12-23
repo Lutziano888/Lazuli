@@ -1,28 +1,69 @@
 [package]
 name = "nexus"
-edition.workspace = true
-version.workspace = true
-publish.workspace = true
+edition = "2024"
+version = "0.1.0"
+publish = false
 
 [dependencies]
 # The scripts allocate a lot of small objects: mimalloc is much faster than the system allocator (esp. on Windows).
 mimalloc = { version = "0.1", default-features = false }
-nexus-css.workspace = true
-nexus-engine.workspace = true
-nexus-js.workspace = true
-nexus-image.workspace = true
-nexus-layout.workspace = true
-nexus-net.workspace = true
-nexus-paint.workspace = true
-nexus-sys.workspace = true
-nexus-text.workspace = true
+nexus-css = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
+nexus-engine = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
+nexus-js = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
+nexus-image = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
+nexus-layout = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
+nexus-net = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
+nexus-paint = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
+nexus-sys = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
+nexus-text = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
 ring = "0.17"
-winit.workspace = true
-softbuffer.workspace = true
+winit = "0.30.13"
+softbuffer = "0.4.8"
 
 [dev-dependencies]
-nexus-net = { workspace = true, features = ["test-server"] }
+nexus-net = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main", features = ["test-server"] }
 
 [features]
 # JavaScript on V8 as a second engine (`NEXUS_ENGINE=v8`); off by default.
 v8 = ["nexus-js/v8"]
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+opt-level = 3
+strip = true
+
+# Shaping and font parsing are slow unoptimized; tests shape a lot of text.
+[profile.dev.package.rustybuzz]
+opt-level = 2
+
+[profile.dev.package.ttf-parser]
+opt-level = 2
+
+[profile.dev.package.fontdb]
+opt-level = 2
+
+# Glyph rasterization is slow unoptimized; tests rasterize a lot of text.
+[profile.dev.package.swash]
+opt-level = 2
+
+[profile.dev.package.skrifa]
+opt-level = 2
+
+[profile.dev.package.read-fonts]
+opt-level = 2
+
+[profile.dev.package.zeno]
+opt-level = 2
+
+# Rasterization is slow unoptimized; tests rasterize a lot of rects and borders.
+[profile.dev.package.tiny-skia]
+opt-level = 2
+
+[profile.dev.package.tiny-skia-path]
+opt-level = 2
+
+# The engine's own changes to these two; a patch counts only in the project that is built.
+[patch.crates-io]
+boa_ast = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
+boa_gc = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
