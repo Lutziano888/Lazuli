@@ -7,7 +7,9 @@ publish = false
 [dependencies]
 # The scripts allocate a lot of small objects: mimalloc is much faster than the system allocator (esp. on Windows).
 mimalloc = { version = "0.1", default-features = false }
+nexus-block = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
 nexus-css = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
+nexus-dom = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
 nexus-engine = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
 nexus-js = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
 nexus-image = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
@@ -17,6 +19,7 @@ nexus-paint = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main"
 nexus-sys = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
 nexus-text = { git = "https://github.com/Lutziano888/Nexus-rs", branch = "main" }
 ring = "0.17"
+serde_json = "1"
 winit = "0.30.13"
 softbuffer = "0.4.8"
 
