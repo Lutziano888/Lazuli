@@ -285,7 +285,7 @@ dependencies = [
 [[package]]
 name = "boa_ast"
 version = "0.22.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "bitflags 2.13.2",
  "boa_interner",
@@ -356,7 +356,7 @@ dependencies = [
 [[package]]
 name = "boa_gc"
 version = "0.22.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "arrayvec",
  "boa_macros",
@@ -2321,7 +2321,7 @@ dependencies = [
 [[package]]
 name = "nexus-block"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "adblock",
  "base64 0.22.1",
@@ -2332,7 +2332,7 @@ dependencies = [
 [[package]]
 name = "nexus-css"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "cssparser",
  "nexus-dom",
@@ -2341,7 +2341,7 @@ dependencies = [
 [[package]]
 name = "nexus-dom"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "encoding_rs",
  "html5ever",
@@ -2350,7 +2350,7 @@ dependencies = [
 [[package]]
 name = "nexus-engine"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "cssparser",
  "nexus-css",
@@ -2368,7 +2368,7 @@ dependencies = [
 [[package]]
 name = "nexus-image"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "image",
  "resvg",
@@ -2377,7 +2377,7 @@ dependencies = [
 [[package]]
 name = "nexus-js"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "boa_engine",
  "nexus-css",
@@ -2392,7 +2392,7 @@ dependencies = [
 [[package]]
 name = "nexus-layout"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "nexus-css",
  "nexus-dom",
@@ -2402,7 +2402,7 @@ dependencies = [
 [[package]]
 name = "nexus-media"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "cpal",
  "rusty_h264-common",
@@ -2414,7 +2414,7 @@ dependencies = [
 [[package]]
 name = "nexus-net"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "brotli-decompressor 5.0.3",
  "bytes",
@@ -2434,7 +2434,7 @@ dependencies = [
 [[package]]
 name = "nexus-paint"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "nexus-css",
  "nexus-dom",
@@ -2447,7 +2447,7 @@ dependencies = [
 [[package]]
 name = "nexus-sys"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "windows-sys 0.59.0",
 ]
@@ -2455,7 +2455,7 @@ dependencies = [
 [[package]]
 name = "nexus-text"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "fontdb",
  "rustybuzz",
@@ -2468,7 +2468,7 @@ dependencies = [
 [[package]]
 name = "nexus-v8"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "v8",
 ]
@@ -2476,7 +2476,7 @@ dependencies = [
 [[package]]
 name = "nexus-vm"
 version = "0.1.0"
-source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#01739c50744706c7d9d292db8342a46eed211780"
+source = "git+https://github.com/Lutziano888/Nexus-rs?branch=main#bbf943b303e0212d83073d4395709ed9cc88f3d9"
 dependencies = [
  "cranelift-codegen",
  "cranelift-frontend",
